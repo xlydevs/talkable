@@ -6,7 +6,7 @@
 
 *Versión en español: [README.es.md](README.es.md)*
 
-[![build](https://github.com/not-xly/talkable/actions/workflows/build.yml/badge.svg)](https://github.com/not-xly/talkable/actions) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![build](https://github.com/xlydevs/talkable/actions/workflows/build.yml/badge.svg)](https://github.com/xlydevs/talkable/actions) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 [Downloads](#install) · [Usage](#usage) · [Building](#building) · [Structure](#structure) · [Roadmap](docs/ROADMAP.md) · [Licenses](THIRD_PARTY_LICENSES.md)
 
@@ -37,7 +37,7 @@ Pick the path that matches you.
 
 ### I just want to use it
 
-Grab the files from the [latest release](https://github.com/not-xly/talkable/releases/latest) (public, no login needed):
+Grab the files from the [latest release](https://github.com/xlydevs/talkable/releases/latest) (public, no login needed):
 
 | Platform | File |
 |---|---|
@@ -45,7 +45,7 @@ Grab the files from the [latest release](https://github.com/not-xly/talkable/rel
 | Linux (x86_64) | `Talkable_0.4.2_amd64.AppImage` (portable, ~84 MB) or `Talkable_0.4.2_amd64.deb` (~7 MB + system packages) |
 | macOS | `Talkable-macOS.zip` (contains `Talkable.app`) |
 
-Bleeding-edge builds from every push are also in [Actions](https://github.com/not-xly/talkable/actions) artifacts (login required, they expire).
+Bleeding-edge builds from every push are also in [Actions](https://github.com/xlydevs/talkable/actions) artifacts (login required, they expire).
 
 Notes per system:
 
@@ -76,7 +76,7 @@ You need git and, depending on the platform:
 - **Windows/Linux**: stable Rust + Node (for the Tauri CLI). On Linux also: `libwebkit2gtk-4.1-dev build-essential curl wget file libxdo-dev libssl-dev libayatana-appindicator3-dev librsvg2-dev libasound2-dev libxtst-dev libxi-dev pkg-config cmake`.
 
 ```bash
-git clone https://github.com/not-xly/talkable.git && cd talkable
+git clone https://github.com/xlydevs/talkable.git && cd talkable
 ```
 
 #### Build (macOS)

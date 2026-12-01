@@ -6,7 +6,7 @@
 
 *English version: [README.md](README.md)*
 
-[![build](https://github.com/not-xly/talkable/actions/workflows/build.yml/badge.svg)](https://github.com/not-xly/talkable/actions) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![build](https://github.com/xlydevs/talkable/actions/workflows/build.yml/badge.svg)](https://github.com/xlydevs/talkable/actions) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 [Descargas](#instalar) · [Cómo se usa](#uso) · [Compilar](#compilar) · [Estructura](#estructura) · [Roadmap](docs/ROADMAP.md) · [Licencias](THIRD_PARTY_LICENSES.md)
 
@@ -37,7 +37,7 @@ Elegí tu camino según lo que quieras hacer.
 
 ### Solo quiero usarlo
 
-Descargá los archivos del [último release](https://github.com/not-xly/talkable/releases/latest) (público, sin login):
+Descargá los archivos del [último release](https://github.com/xlydevs/talkable/releases/latest) (público, sin login):
 
 | Plataforma | Archivo |
 |---|---|
@@ -45,7 +45,7 @@ Descargá los archivos del [último release](https://github.com/not-xly/talkable
 | Linux (x86_64) | `Talkable_0.4.2_amd64.AppImage` (portable, ~84 MB) o `Talkable_0.4.2_amd64.deb` (~7 MB + paquetes del sistema) |
 | macOS | `Talkable-macOS.zip` (contiene `Talkable.app`) |
 
-También hay builds de cada push en los artefactos de [Actions](https://github.com/not-xly/talkable/actions) (piden login y caducan).
+También hay builds de cada push en los artefactos de [Actions](https://github.com/xlydevs/talkable/actions) (piden login y caducan).
 
 Detalles por sistema:
 
@@ -76,7 +76,7 @@ Necesitás git y, según la plataforma:
 - **Windows/Linux**: Rust estable + Node (para el CLI de Tauri). En Linux además: `libwebkit2gtk-4.1-dev build-essential curl wget file libxdo-dev libssl-dev libayatana-appindicator3-dev librsvg2-dev libasound2-dev libxtst-dev libxi-dev pkg-config cmake`.
 
 ```bash
-git clone https://github.com/not-xly/talkable.git && cd talkable
+git clone https://github.com/xlydevs/talkable.git && cd talkable
 ```
 
 #### Compilar (macOS)
