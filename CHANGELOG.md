@@ -7,6 +7,12 @@ and the project uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+## [0.4.3] - 2026-12-03
+
+First release published on GitHub, with installers for the three systems
+(macOS `.app` zip, Windows `.exe`, Linux `.AppImage` and `.deb`). Includes
+everything below.
+
 ## [0.4.2] - 2026-12-01
 
 ### Added
@@ -25,5 +31,6 @@ and the project uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 - Languages: en-US, es-AR, es-ES, es-MX, es-CO, es-CL, pt-BR, fr-FR, it-IT, and
   offline translation between en, es, fr, pt, it and de.
 
-[Unreleased]: https://github.com/xlydevs/talkable/compare/v0.4.2...HEAD
+[Unreleased]: https://github.com/xlydevs/talkable/compare/v0.4.3...HEAD
+[0.4.3]: https://github.com/xlydevs/talkable/releases/tag/v0.4.3
 [0.4.2]: https://github.com/xlydevs/talkable/releases/tag/v0.4.2

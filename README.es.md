@@ -41,8 +41,8 @@ Descargá los archivos del [último release](https://github.com/xlydevs/talkable
 
 | Plataforma | Archivo |
 |---|---|
-| Windows (x64) | `Talkable_0.4.2_x64-setup.exe` (instalador NSIS) |
-| Linux (x86_64) | `Talkable_0.4.2_amd64.AppImage` (portable, ~84 MB) o `Talkable_0.4.2_amd64.deb` (~7 MB + paquetes del sistema) |
+| Windows (x64) | `Talkable_0.4.3_x64-setup.exe` (instalador NSIS) |
+| Linux (x86_64) | `Talkable_0.4.3_amd64.AppImage` (portable, ~84 MB) o `Talkable_0.4.3_amd64.deb` (~7 MB + paquetes del sistema) |
 | macOS | `Talkable-macOS.zip` (contiene `Talkable.app`) |
 
 También hay builds de cada push en los artefactos de [Actions](https://github.com/xlydevs/talkable/actions) (piden login y caducan).
@@ -102,7 +102,7 @@ tauri build          # genera .exe / .AppImage / .deb en target/release/bundle
 
 **Windows y Linux:** **Ctrl derecho** (o **F6** como alternativa). Mismo gesto: mantener para dictar, soltar para pegar, toque rápido para alternar. Un panel flotante arriba a la derecha de la pantalla muestra qué está pasando y el texto mientras hablás, sin robar el foco. Si el atajo global no responde, la ventana trae un botón Dictar; y si el tecleo automático falla, el texto queda en la ventana para copiarlo a mano.
 
-## Estado (v0.3)
+## Estado (v0.4)
 
 Ya funciona:
 
@@ -110,6 +110,8 @@ Ya funciona:
 - macOS: transcripción en el dispositivo (Apple Speech), panel flotante en vivo, auto-escritura con fallback al portapapeles, preferencias y guía inicial. Idiomas: en-US, es-AR, es-ES, es-MX, es-CO, es-CL, pt-BR, fr-FR, it-IT.
 - Windows y Linux: transcripción local con whisper.cpp, pulido opcional con Qwen3-0.6B, un panel flotante de dictado con texto en vivo sobre el escritorio y una guía inicial que exige el modelo de transcripción (el pulido con IA queda opcional).
 - Pulido con IA (opcional): un modelo chico corriendo en tu máquina arregla puntuación, tildes, mayúsculas y muletillas.
+- Traducción sin conexión (opcional, necesita el modelo de IA): traduce el dictado a en/es/fr/pt/it/de en tu equipo.
+- Texto en vivo mientras hablás (macOS y Windows/Linux); descargas reanudables con verificación de tamaño; indicador de sin conexión; los dictados de más de 2 minutos pegan lo capturado con una nota.
 
 En camino: atajo configurable, comandos de voz, auto-actualizaciones. Detalle en [docs/ROADMAP.md](docs/ROADMAP.md).
 
