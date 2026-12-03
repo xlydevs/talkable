@@ -43,7 +43,7 @@ Descargá los archivos del [último release](https://github.com/xlydevs/talkable
 |---|---|
 | Windows (x64) | `Talkable_0.4.3_x64-setup.exe` (instalador NSIS) |
 | Linux (x86_64) | `Talkable_0.4.3_amd64.AppImage` (portable, ~84 MB) o `Talkable_0.4.3_amd64.deb` (~7 MB + paquetes del sistema) |
-| macOS | `Talkable-macOS.zip` (contiene `Talkable.app`) |
+| macOS | `Talkable-macOS.dmg` (arrastrá `Talkable.app` a Aplicaciones) o `Talkable-macOS.zip` |
 
 También hay builds de cada push en los artefactos de [Actions](https://github.com/xlydevs/talkable/actions) (piden login y caducan).
 
@@ -67,6 +67,16 @@ Los modelos descargados viven fuera de la app, así que quitar la app sola no lo
 - **Windows**: desinstalá desde Configuración › Aplicaciones. El desinstalador pregunta si también querés borrar los modelos y ajustes descargados (viven en `%APPDATA%\talkable`).
 - **Linux**: quitá el paquete con tu gestor de paquetes (o borrá el `.AppImage`). Los modelos y ajustes están en `~/.local/share/talkable` — borrá esa carpeta para recuperar el espacio.
 - **macOS**: mové Talkable.app a la Papelera. El modelo de pulido con IA (~335 MB) queda en la caché `~/.cache/huggingface/hub` y tus ajustes en `~/Library/Preferences/local.talkable.app.plist` — borralos si querés dejar todo limpio.
+
+### O pegale esto a tu agente de IA
+
+```text
+Instalá Talkable en este ordenador, desde https://github.com/xlydevs/talkable.
+- macOS: bajá https://github.com/xlydevs/talkable/releases/latest/download/Talkable-macOS.dmg, abrilo, arrastrá Talkable a /Applications y expulsá el disco.
+- Windows: bajá https://github.com/xlydevs/talkable/releases/latest/download/Talkable_0.4.3_x64-setup.exe y ejecutalo (instalador, sin permisos de administrador).
+- Linux: bajá https://github.com/xlydevs/talkable/releases/latest/download/Talkable_0.4.3_amd64.AppImage, dale permiso de ejecución y ejecutalo; necesita sesión X11.
+Después abrí Talkable una vez y decime qué permisos conceder (micrófono, reconocimiento de voz, monitorización de entrada, accesibilidad). No instales nada más ni cambies otros ajustes.
+```
 
 ### Quiero compilarlo
 

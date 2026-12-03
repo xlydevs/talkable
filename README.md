@@ -43,7 +43,7 @@ Grab the files from the [latest release](https://github.com/xlydevs/talkable/rel
 |---|---|
 | Windows (x64) | `Talkable_0.4.3_x64-setup.exe` (NSIS installer) |
 | Linux (x86_64) | `Talkable_0.4.3_amd64.AppImage` (portable, ~84 MB) or `Talkable_0.4.3_amd64.deb` (~7 MB + system packages) |
-| macOS | `Talkable-macOS.zip` (contains `Talkable.app`) |
+| macOS | `Talkable-macOS.dmg` (drag `Talkable.app` to Applications) or `Talkable-macOS.zip` |
 
 Bleeding-edge builds from every push are also in [Actions](https://github.com/xlydevs/talkable/actions) artifacts (login required, they expire).
 
@@ -51,7 +51,7 @@ Notes per system:
 
 - **Windows**: on first launch the app downloads the transcription model (~145 MB, required — setup can't finish without it) and, if you want AI polish, the polish model (~400 MB, optional). Afterwards it works offline. A small floating panel shows what's happening and the text as you speak. If SmartScreen warns you: More info → Run anyway (unsigned build for now).
 - **Linux**: an **X11** session is required to type into other apps, plus the `libwebkit2gtk-4.1` package. On Wayland, dictate with the Dictate button and copy the text by hand.
-- **macOS**: being an unsigned build for now, right-click → Open on first launch (or allow it in Settings › Privacy & Security). Then grant what it asks for:
+- **macOS**: open the `.dmg`, drag Talkable to Applications and eject the disk. Being an unsigned build for now, right-click → Open on first launch (or allow it in Settings › Privacy & Security). Then grant what it asks for:
 
 | Permission | Why |
 |---|---|
@@ -67,6 +67,16 @@ The downloaded models live outside the app, so removing the app alone leaves the
 - **Windows**: uninstall from Settings › Apps. The uninstaller asks whether to also delete the downloaded models and settings (they live in `%APPDATA%\talkable`).
 - **Linux**: remove the package with your package manager (or delete the `.AppImage` file). The models and settings are in `~/.local/share/talkable` — delete that folder to reclaim the space.
 - **macOS**: move Talkable.app to the Trash. The AI model (~335 MB) is cached in `~/.cache/huggingface/hub` (older versions used `~/Library/Caches/huggingface` — check both) and your settings in `~/Library/Preferences/local.talkable.app.plist` — delete those if you want everything gone.
+
+### Or paste this to your AI agent
+
+```text
+Install Talkable on this computer, from https://github.com/xlydevs/talkable.
+- macOS: download https://github.com/xlydevs/talkable/releases/latest/download/Talkable-macOS.dmg, open it, drag Talkable to /Applications and eject the disk.
+- Windows: download https://github.com/xlydevs/talkable/releases/latest/download/Talkable_0.4.3_x64-setup.exe and run it (installer, no admin needed).
+- Linux: download https://github.com/xlydevs/talkable/releases/latest/download/Talkable_0.4.3_amd64.AppImage, chmod +x it and run it; X11 session required.
+Then open Talkable once and tell me which permissions to grant (microphone, speech recognition, input monitoring, accessibility). Do not install anything else or change other settings.
+```
 
 ### I want to build it
 

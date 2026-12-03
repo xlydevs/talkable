@@ -74,11 +74,16 @@ jobs:
       - name: Zip app
         run: ditto -c -k --sequesterRsrc --keepParent macos/build/Talkable.app Talkable-macOS.zip
 
+      - name: Build DMG
+        run: hdiutil create -volname Talkable -srcfolder macos/build/Talkable.app -ov -format UDZO Talkable-macOS.dmg
+
       - name: Upload artifacts
         uses: actions/upload-artifact@v4
         with:
           name: release-macos
-          path: Talkable-macOS.zip
+          path: |
+            Talkable-macOS.zip
+            Talkable-macOS.dmg
           if-no-files-found: error
 
   publish:
