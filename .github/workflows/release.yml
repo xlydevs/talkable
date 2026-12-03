@@ -99,7 +99,10 @@ jobs:
       - name: Flatten files
         # Los artefactos de win/linux llegan con subcarpetas (bundle/nsis/...);
         # softprops solo sube `dist/*` (no recursivo), así que se aplana.
-        run: find dist -mindepth 2 -type f -exec mv -t dist {} + && find dist -type f
+        run: |
+          find dist -mindepth 2 -type f -exec mv -t dist {} +
+          rm -f dist/linuxdeploy*
+          find dist -type f
 
       - name: Publish release
         uses: softprops/action-gh-release@v2
