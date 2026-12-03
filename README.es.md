@@ -8,7 +8,7 @@
 
 [![build](https://github.com/xlydevs/talkable/actions/workflows/build.yml/badge.svg)](https://github.com/xlydevs/talkable/actions) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
-[Descargas](#instalar) · [Cómo se usa](#uso) · [Compilar](#compilar) · [Estructura](#estructura) · [Roadmap](docs/ROADMAP.md) · [Licencias](THIRD_PARTY_LICENSES.md)
+[Descargas](#instalar) · [Cómo se usa](#uso) · [Compilar](#quiero-compilarlo) · [Estructura](#estructura) · [Roadmap](docs/ROADMAP.md) · [Licencias](THIRD_PARTY_LICENSES.md)
 
 Talkable convierte tu voz en texto en **cualquier aplicación**, usando **solo tu computadora**: sin nube, sin cuentas, sin suscripciones y sin límite de palabras.
 
