@@ -98,10 +98,14 @@ jobs:
 
       - name: Flatten files
         # Los artefactos de win/linux llegan con subcarpetas (bundle/nsis/...);
-        # softprops solo sube `dist/*` (no recursivo), así que se aplana.
+        # softprops solo sube `dist/*` (no recursivo), así que se aplanan.
         run: |
           find dist -mindepth 2 -type f -exec mv -t dist {} +
           rm -f dist/linuxdeploy*
+          # Nombres sin versión: /releases/latest/download/<nombre> no cambia entre releases.
+          mv dist/Talkable_*_x64-setup.exe dist/Talkable-Windows-x64-setup.exe
+          mv dist/Talkable_*_amd64.AppImage dist/Talkable-Linux-x64.AppImage
+          mv dist/Talkable_*_amd64.deb dist/Talkable-Linux-x64.deb
           find dist -type f
 
       - name: Publish release

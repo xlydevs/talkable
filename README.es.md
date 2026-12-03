@@ -37,15 +37,13 @@ Elegí tu camino según lo que quieras hacer.
 
 ### Solo quiero usarlo
 
-Descargá los archivos del [último release](https://github.com/xlydevs/talkable/releases/latest) (público, sin login):
+Elegí tu sistema. Cada enlace descarga el archivo directamente del último release (público, sin login):
 
 | Plataforma | Archivo |
 |---|---|
-| Windows (x64) | `Talkable_0.4.3_x64-setup.exe` (instalador NSIS) |
-| Linux (x86_64) | `Talkable_0.4.3_amd64.AppImage` (portable, ~84 MB) o `Talkable_0.4.3_amd64.deb` (~7 MB + paquetes del sistema) |
-| macOS | `Talkable-macOS.dmg` (arrastrá `Talkable.app` a Aplicaciones) o `Talkable-macOS.zip` |
-
-También hay builds de cada push en los artefactos de [Actions](https://github.com/xlydevs/talkable/actions) (piden login y caducan).
+| macOS | [Talkable-macOS.dmg](https://github.com/xlydevs/talkable/releases/latest/download/Talkable-macOS.dmg) (arrastrá `Talkable.app` a Aplicaciones) o [Talkable-macOS.zip](https://github.com/xlydevs/talkable/releases/latest/download/Talkable-macOS.zip) |
+| Windows (x64) | [Talkable-Windows-x64-setup.exe](https://github.com/xlydevs/talkable/releases/latest/download/Talkable-Windows-x64-setup.exe) (instalador NSIS, ~5 MB) |
+| Linux (x86_64) | [Talkable-Linux-x64.AppImage](https://github.com/xlydevs/talkable/releases/latest/download/Talkable-Linux-x64.AppImage) (portable, ~85 MB) o [Talkable-Linux-x64.deb](https://github.com/xlydevs/talkable/releases/latest/download/Talkable-Linux-x64.deb) (~7 MB + paquetes del sistema) |
 
 Detalles por sistema:
 
@@ -73,8 +71,8 @@ Los modelos descargados viven fuera de la app, así que quitar la app sola no lo
 ```text
 Instalá Talkable en este ordenador, desde https://github.com/xlydevs/talkable.
 - macOS: bajá https://github.com/xlydevs/talkable/releases/latest/download/Talkable-macOS.dmg, abrilo, arrastrá Talkable a /Applications y expulsá el disco.
-- Windows: bajá https://github.com/xlydevs/talkable/releases/latest/download/Talkable_0.4.3_x64-setup.exe y ejecutalo (instalador, sin permisos de administrador).
-- Linux: bajá https://github.com/xlydevs/talkable/releases/latest/download/Talkable_0.4.3_amd64.AppImage, dale permiso de ejecución y ejecutalo; necesita sesión X11.
+- Windows: bajá https://github.com/xlydevs/talkable/releases/latest/download/Talkable-Windows-x64-setup.exe y ejecutalo (instalador, sin permisos de administrador).
+- Linux: bajá https://github.com/xlydevs/talkable/releases/latest/download/Talkable-Linux-x64.AppImage, dale permiso de ejecución y ejecutalo; necesita sesión X11.
 Después abrí Talkable una vez y decime qué permisos conceder (micrófono, reconocimiento de voz, monitorización de entrada, accesibilidad). No instales nada más ni cambies otros ajustes.
 ```
 
