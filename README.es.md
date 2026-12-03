@@ -51,7 +51,7 @@ Detalles por sistema:
 
 - **Windows**: la primera vez, la app descarga el modelo de transcripción (~145 MB, obligatorio: la configuración no se puede completar sin él) y, si querés pulido con IA, el modelo de pulido (~400 MB, opcional). Después funciona offline. Un panel flotante pequeño muestra qué está pasando y el texto mientras hablás. Si SmartScreen avisa al instalar: Más información → Ejecutar de todas formas (build sin firmar de momento).
 - **Linux**: hace falta sesión **X11** para escribir en otras apps, más el paquete `libwebkit2gtk-4.1`. En Wayland se dicta con el botón Dictar y el texto se copia a mano.
-- **macOS**: al ser una build sin firmar, la primera vez hacé clic derecho → Abrir (o permitirla en Ajustes › Privacidad y seguridad). Después dale los permisos que pide:
+- **macOS**: abrí el `.dmg`, arrastrá Talkable a Aplicaciones y expulsá el disco. Al ser una build sin firmar, la primera vez hacé clic derecho → Abrir (o permitirla en Ajustes › Privacidad y seguridad). Después dale los permisos que pide:
 
 | Permiso | Para qué |
 |---|---|
